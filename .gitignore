@@ -1,0 +1,9 @@
+# VS Code
+.vscode/
+
+# This directory is mounted into the LocalStack container when it runs, allowing LocalStack to:
+# - Persist data between container restarts
+# - Maintain state for local AWS service emulation
+# - Keep logs accessible from the host machine
+# - Cache certificates and configurations
+volume/
